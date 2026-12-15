@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+qdrant-client
+requests
+python-dotenv
+langchain-text-splitters
+numpy

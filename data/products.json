@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "pavadinimas": "Išmanusis dulkių siurblys-robotas RoboClean X1",
+    "kategorija": "Namų tvarkymas",
+    "paskirtis": "grindų siurbimas ir plovimas",
+    "kaina_eur": 349.99,
+    "likutis": 12,
+    "aprasymas": "Galingas robotas siurblys su LiDAR navigacija, drėgno valymo funkcija ir 180 min. baterijos veikimu. Tinka namams su gyvūnais.",
+    "garantija_men": 24
+  },
+  {
+    "id": "2",
+    "pavadinimas": "Belaidės triukšmą slopinančios ausinės SoundPro ANC",
+    "kategorija": "Garso technika",
+    "paskirtis": "muzikos klausymas, darbas triukšmingoje aplinkoje, kelionės",
+    "kaina_eur": 129.0,
+    "likutis": 25,
+    "aprasymas": "Aktyvus triukšmo slopinimas (ANC), iki 40 valandų veikimo laikas, Bluetooth 5.3, integruotas mikrofonas skambučiams.",
+    "garantija_men": 24
+  },
+  {
+    "id": "3",
+    "pavadinimas": "Ergonomiška belaidė pelė ErgoClick Vertical",
+    "kategorija": "Kompiuterių priedai",
+    "paskirtis": "darbas biure, riešo skausmo prevencija",
+    "kaina_eur": 45.5,
+    "likutis": 0,
+    "aprasymas": "Vertikali ergonomiška pelė, mažinanti riešo įtampą. Įkraunama per USB-C, reguliuojamas jautrumas iki 2400 DPI.",
+    "garantija_men": 24
+  },
+  {
+    "id": "4",
+    "pavadinimas": "Išmanusis oro valytuvas PureAir Home",
+    "kategorija": "Klimato kontrolė",
+    "paskirtis": "oro valymas nuo alergenų, dulkių ir kvapų",
+    "kaina_eur": 189.0,
+    "likutis": 7,
+    "aprasymas": "HEPA H13 filtras sulaiko 99.97% dalelių. Tinka patalpoms iki 45 kv. m. Valdomas mobiliąja programėle.",
+    "garantija_men": 24
+  },
+  {
+    "id": "5",
+    "pavadinimas": "Mechaninė klaviatūra KeyMaster TKL",
+    "kategorija": "Kompiuterių priedai",
+    "paskirtis": "žaidimai ir greitas teksto rinkimas",
+    "kaina_eur": 89.99,
+    "likutis": 15,
+    "aprasymas": "Kompaktiška klaviatūra be skaičių bloko su tyliais rudais jungikliais (Brown switches) ir baltu LED apšvietimu.",
+    "garantija_men": 24
+  },
+  {
+    "id": "6",
+    "pavadinimas": "Išmanioji Wi-Fi rozetė SmartPlug Mini (2 vnt.)",
+    "kategorija": "Išmanieji namai",
+    "paskirtis": "elektros energijos stebėjimas ir nuotolinis valdymas",
+    "kaina_eur": 24.99,
+    "likutis": 40,
+    "aprasymas": "Leidžia įjungti/išjungti prietaisus telefonu, nustatyti tvarkaraščius ir matuoti elektros suvartojimą. Veikia su Google Home ir Alexa.",
+    "garantija_men": 24
+  },
+  {
+    "id": "7",
+    "pavadinimas": "Nešiojama įkrovimo stotelė PowerBank Ultra 20000mAh",
+    "kategorija": "Įkrovimas ir baterijos",
+    "paskirtis": "telefonų ir nešiojamų kompiuterių įkrovimas kelionėse",
+    "kaina_eur": 59.0,
+    "likutis": 18,
+    "aprasymas": "65W greitasis įkrovimas per USB-C PD jungtį. Vienu metu galima krauti iki 3 įrenginių. Tinka neštis į lėktuvą.",
+    "garantija_men": 12
+  },
+  {
+    "id": "8",
+    "pavadinimas": "4K internetinė vaizdo kamera StreamCam Pro",
+    "kategorija": "Kompiuterių priedai",
+    "paskirtis": "vaizdo skambučiai, nuotolinis darbas, transliacijos",
+    "kaina_eur": 115.0,
+    "likutis": 9,
+    "aprasymas": "Ultra HD 4K raiška, automatinis šviesos koregavimas, dvigubas stereofoninis mikrofonas ir privatumo užsklanda.",
+    "garantija_men": 24
+  },
+  {
+    "id": "9",
+    "pavadinimas": "Išmanusis LED stalinis šviestuvas DeskLight EyeCare",
+    "kategorija": "Apšvietimas",
+    "paskirtis": "darbo stalo apšvietimas, akių apsauga",
+    "kaina_eur": 39.0,
+    "likutis": 22,
+    "aprasymas": "Reguliuojama šviesos temperatūra (3000K-6000K) ir ryškumas. Turi integruotą belaidį telefono įkroviklį pagrinde.",
+    "garantija_men": 24
+  },
+  {
+    "id": "10",
+    "pavadinimas": "Išmanioji vaizdo auklė BabyWatch Wi-Fi",
+    "kategorija": "Išmanieji namai",
+    "paskirtis": "kūdikio ar kambario stebėjimas",
+    "kaina_eur": 79.0,
+    "likutis": 5,
+    "aprasymas": "Full HD kamera su naktiniu matymu, verksmo ir judesio davikliais, dvipusiu garsu bei kambario temperatūros jutikliu.",
+    "garantija_men": 24
+  },
+    {
+    "id": "11",
+    "pavadinimas": "NEON FLEX LED juosta 5m, RGB, 12V",
+    "kategorija": "Apšvietimas",
+    "paskirtis": "Patalpų apšvietimas, dekoravimas",
+    "kaina_eur": 484.03,
+    "likutis": 3,
+    "aprasymas": "Profesionalus, patikimas ir estetiškas apšvietimo sprendimas didelės apimties projektams, net 50 metrų ritė jaukios, 3000K šiltos šviesos jūsų interjero bei eksterjero vizijoms įgyvendinti!.",
+    "garantija_men": 24
+  },
+    {
+    "id": "12",
+    "pavadinimas": "LED sandėlio šviestuvas SULAN, 3CCT, 150W, IP65",
+    "kategorija": "Apšvietimas",
+    "paskirtis": "Patalpų apšvietimas, dekoravimas",
+    "kaina_eur": 29.0,
+    "likutis": 40,
+    "aprasymas": "LED sandėlio šviestuvas SULAN iš LED line LITE yra patikimas pramoninis apšvietimo sprendimas, pritaikytas sandėliavimo ir komercinėms patalpoms. Šis kokybiškas šviesos šaltinis pasižymi 100W galia ir sukuria 10000 lm šviesos srautą, užtikrindamas ryškų bei tolygų darbo zonos apšvietimą.",
+    "garantija_men": 24
+  },
+    {
+    "id": "13",
+    "pavadinimas": "3D spausdintuvas Core One+",
+    "kategorija": "3D spausdinimas ir elektronika",
+    "paskirtis": "3D spausdinimas",
+    "kaina_eur": 1395.83,
+    "likutis": 3,
+    "aprasymas": "Prusa CORE One yrapažangus, visiškai uždaro tipo CoreXY 3D spausdintuvas, sukurtas derinti tvirtą konstrukciją, aukštą spausdinimo kokybę ir plačią medžiagų suderinamumą.",
+    "garantija_men": 24
+  },
+    {
+    "id": "15",
+    "pavadinimas": "3D spausdintuvas Creality SPARKX i7 Nano Combo 260x260mm su CFS Nano",
+    "kategorija": "3D spausdinimas ir elektronika",
+    "paskirtis": "3D spausdinimas",
+    "kaina_eur": 387.03,
+    "likutis": 9,
+    "aprasymas": "Creality SPARKX i7 Nano Combo sujungia SPARKX i7 spausdintuvą ir CFS Nano keturių lizdų siūlų modulį. Pagal 3DJake, CFS Nano yra integruotas gamykloje, todėl daugiaspalvis spausdinimas nereikalauja išorinio siūlų dėklo.",
+    "garantija_men": 24
+  },
+    {
+    "id": "16",
+    "pavadinimas": "Plaktukas viniatraukis 227g PD-2609 Pro'sKit",
+    "kategorija": "Bendrosios paskirties įrankiai",
+    "paskirtis": "plaktukai ir griebtuvai",
+    "kaina_eur": 3.55,
+    "likutis": 200,
+    "aprasymas": "Plaktukas viniatraukis 227g PD-2609 Pro'sKit yra universalus rankinis įrankis, skirtas patogiam vinių kalimui bei greitam jų šalinimui. Šis staliaus plaktukas su integruotu vinių traukikliu puikiai tinka įvairiems meistravimo, montavimo ir smulkiems remonto darbams.",
+    "garantija_men": 24
+  },
+      {
+    "id": "17",
+    "pavadinimas": "Plaktukas 280g PD-2616 Pro'sKit",
+    "kategorija": "Bendrosios paskirties įrankiai",
+    "paskirtis": "plaktukai ir griebtuvai",
+    "kaina_eur": 12.55,
+    "likutis": 100,
+    "aprasymas": "Ieškote tvirto ir patikimo plaktuko, tinkamo įvairiems darbams? Pro'sKit PD-2616 - tai puikus pasirinkimas tiek profesionalams, tiek mėgėjams. Šis 280g plaktukas pasižymi ergonomiška rankena, užtikrinančia patogų laikymą ir mažinanti nuovargį ilgesnio naudojimo metu. Aukštos kokybės medžiagos garantuoja ilgaamžiškumą ir atsparumą dėvėjimuisi. Nesvarbu, ar kalate vinis, ar atliekate smulkius remonto darbus, Pro'sKit PD-2616 plaktukas bus jūsų patikimas pagalbininkas.",
+    "garantija_men": 24
+  }
+]
