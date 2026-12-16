@@ -30,7 +30,7 @@ Reikalavimai:
 
 Diegimas:
 
-- Parsisiuskite repozitorija iš Git (git clone <GIT> cd chatbot).
+- Parsisiuskite repozitorija iš Git (git clone <https://github.com/martynasliepa-liepa/chatbot> cd chatbot).
 - Fine tune modelis google diske (https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing).
 - Sukurkite .env failą (cp .env.example .env).
 - Parsisiukite Tuned modelį iš google Drive (nuoroda).
