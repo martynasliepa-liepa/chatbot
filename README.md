@@ -30,20 +30,37 @@ Reikalavimai:
 
 Diegimas:
 
-- Parsisiuskite repozitorija iš Git (git clone <https://github.com/martynasliepa-liepa/chatbot> cd chatbot).
-- Fine tune modelis google diske (https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing).
-- Sukurkite .env failą (cp .env.example .env).
-- Parsisiukite Tuned modelį iš google Drive (nuoroda).
+- Susikurkite naują aplakalą Visual Code Studio.
+- Atsidarykite terminalą.
+- Parsisiuskite repozitorija iš Git įvedę komanda termianle:
+git clone https://github.com/martynasliepa-liepa/chatbot  
+
+- ir eikite į pagridinti aplakalą su komanda :
+cd chatbot
+
+- Atsisiuskite Fine tune modeli iš google disko adresas:
+https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing
+
+- Sukurkite .env failą  galima tiesiog pervadinti example failą -- .env.example --> .env
 - Perkelkite atsisiųstą failą Qwen2.5-7B-Instruct.Q4_K_M.gguf į /tuned aplankalą (pvz. tuning/Qwen2.5-7B-Instruct.Q4_K_M.gguf).
-- Diegiiame vektorių modelį su komanda (docker exec -it eshop-ollama ollama pull bge-m3).
-- Apmokyto modelio sukūrimas (docker exec -it eshop-ollama ollama create technamai-bot -f /tuning/Modelfile).
-- Užpildome RAG duomenų bazę su komanda (docker exec -it eshop-backend python backend/ingest.py).
+- Užkrauname i Docker su komanda teriminale:
+docker-compose up --build -d
 
-Komanda sistemos paleidimui (docker-compose up -d).
-Komanda sistemos sutabdymui (docker-compose stop).
+- Diegiame vektorių modelį su komanda:
+docker exec -it eshop-ollama ollama pull bge-m3
 
-Vartotojo sąsaja galiam pasiekti per : http://localhost:8501
+- Apmokyto modelio sukūrimas su komanda:
+docker exec -it eshop-ollama ollama create technamai-bot -f /tuning/Modelfile
 
-Dokumentacija per : http://localhost:8000/docs
+- Užpildome RAG duomenų bazę su komanda:
+docker exec -it eshop-backend python backend/ingest.py
 
-- Sistemos sustabdymas (docker-compose down).
+- Komanda sistemos paleidimui:
+docker-compose up -d
+
+- Vartotojo sąsaja galiam pasiekti per : http://localhost:8501
+- Komanda sistemos sutabdymui:
+docker-compose stop
+
+- Sistemos sustabdymas ir konteinėriu ištrinimas:
+ docker-compose down
