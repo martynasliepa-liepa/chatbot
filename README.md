@@ -58,7 +58,7 @@ docker exec -it eshop-backend python backend/ingest.py
 - Komanda sistemos paleidimui:
 docker-compose up -d
 
-- Vartotojo sąsaja galiam pasiekti per : http://localhost:8501
+- Vartotojo sąsaja galima pasiekti per : http://localhost:8501
 - Komanda sistemos sutabdymui:
 docker-compose stop
 
