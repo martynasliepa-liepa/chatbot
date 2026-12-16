@@ -8,4 +8,4 @@ venv/
 qdrant_storage/
 tuning/*.gguf
 app.log
-tuning/adapter_model
+tuning/*.safetensors
