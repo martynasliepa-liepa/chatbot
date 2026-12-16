@@ -42,7 +42,7 @@ cd chatbot
 https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing
 
 - Sukurkite .env failą  galima tiesiog pervadinti example failą -- .env.example --> .env
-- Perkelkite atsisiųstą failą Qwen2.5-7B-Instruct.Q4_K_M.gguf į /tuned aplankalą (pvz. tuning/Qwen2.5-7B-Instruct.Q4_K_M.gguf).
+- Perkelkite atsisiustą failą Qwen2.5-7B-Instruct.Q4_K_M.gguf į /tuned aplankalą (pvz. tuning/Qwen2.5-7B-Instruct.Q4_K_M.gguf).
 - Užkrauname i Docker su komanda teriminale:
 docker-compose up --build -d
 
@@ -64,3 +64,16 @@ docker-compose stop
 
 - Sistemos sustabdymas ir konteinėriu ištrinimas:
  docker-compose down
+
+# Base modelio ir Tuned modelio palyginimas ir testavimas
+
+- Modelių palyginimo informacija galiam rasti 
+REPORT.md
+
+- Testai su 50 klausimų atlikti su Base ir Tuned modeliu Juos galima rasti:
+eval/base_model_results.json ir eval/finetuned_model_results.json
+
+# Youtube
+
+- Tumpas chatbot testas youtube:
+https://youtu.be/TyDREbCUtZ0
