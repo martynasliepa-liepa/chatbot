@@ -30,20 +30,50 @@ Reikalavimai:
 
 Diegimas:
 
-- Parsisiuskite repozitorija iš Git (git clone <https://github.com/martynasliepa-liepa/chatbot> cd chatbot).
-- Fine tune modelis google diske (https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing).
-- Sukurkite .env failą (cp .env.example .env).
-- Parsisiukite Tuned modelį iš google Drive (nuoroda).
-- Perkelkite atsisiųstą failą Qwen2.5-7B-Instruct.Q4_K_M.gguf į /tuned aplankalą (pvz. tuning/Qwen2.5-7B-Instruct.Q4_K_M.gguf).
-- Diegiiame vektorių modelį su komanda (docker exec -it eshop-ollama ollama pull bge-m3).
-- Apmokyto modelio sukūrimas (docker exec -it eshop-ollama ollama create technamai-bot -f /tuning/Modelfile).
-- Užpildome RAG duomenų bazę su komanda (docker exec -it eshop-backend python backend/ingest.py).
+- Susikurkite naują aplakalą Visual Code Studio.
+- Atsidarykite terminalą.
+- Parsisiuskite repozitorija iš Git įvedę komanda termianle:
+git clone https://github.com/martynasliepa-liepa/chatbot  
 
-Komanda sistemos paleidimui (docker-compose up -d).
-Komanda sistemos sutabdymui (docker-compose stop).
+- ir eikite į pagridinti aplakalą su komanda :
+cd chatbot
 
-Vartotojo sąsaja galiam pasiekti per : http://localhost:8501
+- Atsisiuskite Fine tune modeli iš google disko adresas:
+https://drive.google.com/file/d/16Bssr4fnUnpH0shC96-hKd_pUBE9-UTe/view?usp=sharing
 
-Dokumentacija per : http://localhost:8000/docs
+- Sukurkite .env failą  galima tiesiog pervadinti example failą -- .env.example --> .env
+- Perkelkite atsisiustą failą Qwen2.5-7B-Instruct.Q4_K_M.gguf į /tuned aplankalą (pvz. tuning/Qwen2.5-7B-Instruct.Q4_K_M.gguf).
+- Užkrauname i Docker su komanda teriminale:
+docker-compose up --build -d
 
-- Sistemos sustabdymas (docker-compose down).
+- Diegiame vektorių modelį su komanda:
+docker exec -it eshop-ollama ollama pull bge-m3
+
+- Apmokyto modelio sukūrimas su komanda:
+docker exec -it eshop-ollama ollama create technamai-bot -f /tuning/Modelfile
+
+- Užpildome RAG duomenų bazę su komanda:
+docker exec -it eshop-backend python backend/ingest.py
+
+- Komanda sistemos paleidimui:
+docker-compose up -d
+
+- Vartotojo sąsaja galima pasiekti per : http://localhost:8501
+- Komanda sistemos sutabdymui:
+docker-compose stop
+
+- Sistemos sustabdymas ir konteinėriu ištrinimas:
+ docker-compose down
+
+# Base modelio ir Tuned modelio palyginimas ir testavimas
+
+- Modelių palyginimo informacija galiam rasti 
+REPORT.md
+
+- Testai su 50 klausimų atlikti su Base ir Tuned modeliu Juos galima rasti:
+eval/base_model_results.json ir eval/finetuned_model_results.json
+
+# Youtube
+
+- Tumpas chatbot testas youtube:
+https://youtu.be/TyDREbCUtZ0
