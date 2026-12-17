@@ -76,7 +76,7 @@ products = [
         "garantija_men": 12
     },
     {
-        "id": "",
+        "id": "8",
         "pavadinimas": "4K internetinė vaizdo kamera StreamCam Pro",
         "kategorija": "Kompiuterių priedai",
         "paskirtis": "vaizdo skambučiai, nuotolinis darbas, transliacijos",
